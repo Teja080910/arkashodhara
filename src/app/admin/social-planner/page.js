@@ -76,7 +76,7 @@ export default function SocialPlannerPage() {
   const [seriesForm, setSeriesForm] = useState({ topic: '', totalDays: 30, startDate: today(1), audience: 'beginners' });
   const [festivalForm, setFestivalForm] = useState({ date: today(30), name: '', greeting: '', hashtags: '' });
   const [dayOpen, setDayOpen] = useState(false);
-  const [dayForm, setDayForm] = useState({ date: today(3), time: '09:00', title: '', day: '', platforms: ['linkedin'], assetKind: 'image', caption: '' });
+  const [dayForm, setDayForm] = useState({ date: today(3), time: '17:00', title: '', day: '', platforms: ['linkedin'], assetKind: 'image', caption: '' });
   const [scriptItem, setScriptItem] = useState(null);
   const [scriptText, setScriptText] = useState('');
   const [scriptError, setScriptError] = useState('');
@@ -161,7 +161,7 @@ export default function SocialPlannerPage() {
       });
       if (!result?.calendarId) throw new Error('Could not create the day');
       setDayOpen(false);
-      setDayForm({ date: today(3), time: '09:00', title: '', day: '', platforms: ['linkedin'], assetKind: 'image', caption: '' });
+      setDayForm({ date: today(3), time: '17:00', title: '', day: '', platforms: ['linkedin'], assetKind: 'image', caption: '' });
     }, 'Day created');
   };
 
@@ -549,7 +549,7 @@ export default function SocialPlannerPage() {
         <div className="grid gap-5 lg:grid-cols-[0.8fr_1.2fr]">
           <Card>
             <h2 className="text-sm font-semibold text-white">New topic series</h2>
-            <p className="mt-1 text-xs text-slate-500">Creates one daily post per day and schedules it at 09:00.</p>
+            <p className="mt-1 text-xs text-slate-500">Creates one daily post per day and schedules it at 17:00.</p>
             <form onSubmit={createSeries} className="mt-4 space-y-3">
               <label className="block">
                 <span className="mb-1 block text-[11px] text-slate-400">Topic</span>
