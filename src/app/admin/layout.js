@@ -11,6 +11,7 @@ import {
   LayoutDashboard,
   ListChecks,
   Menu,
+  Play,
   Send,
   Server,
   Sparkles,
@@ -24,6 +25,7 @@ const socialLinks = [
   { href: '/admin/social-planner?platform=facebook', label: 'Facebook', icon: Users },
   { href: '/admin/social-planner?platform=linkedin', label: 'LinkedIn', icon: Briefcase },
   { href: '/admin/social-planner?status=pending_approval', label: 'Approvals', icon: ListChecks },
+  { href: '/admin/social-planner?platform=youtube', label: 'YouTube', icon: Play },
   { href: '/admin/social-planner?status=published', label: 'Published', icon: Send },
 ];
 

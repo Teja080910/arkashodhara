@@ -680,7 +680,7 @@ export default function SocialPlannerPage() {
               </label>
             </div>
             <div className="mt-3 flex flex-wrap gap-3 text-[11px] text-slate-300">
-              {['linkedin', 'instagram', 'facebook'].map((platform) => (
+              {['linkedin', 'instagram', 'facebook', 'youtube'].map((platform) => (
                 <label key={platform} className="inline-flex items-center gap-1.5">
                   <input
                     type="checkbox"
